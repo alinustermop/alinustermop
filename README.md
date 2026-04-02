@@ -7,4 +7,6 @@ I want to build automated systems to handle data so humans don't have to.
 - **Languages**: Python (Pandas, Polars, discord.py), SQL.
 - **Infrastructure**: Docker, GCP, SQLite.
 - **Data Visualization**: Matplotlib, Seaborn.
+
+
 [LinkedIn](https://www.linkedin.com/in/alina-matushyna/) | [Email](mailto:alinustermop@gmail.com)
