@@ -1,7 +1,6 @@
-## Hi there 👋
-I'm Alina.
-Junior Data Engineer / Analyst from Ukraine. 
-I want to build automated systems to handle data so humans don't have to.
+## Hello there 👀
+I'm Alina, a Junior Data Engineer / Analyst from Ukraine. 
+I like to build automated systems to handle data so humans don't have to.
 
 ### Technical Toolkit
 - **Languages**: Python (Pandas, Polars, discord.py), SQL.
