@@ -1,5 +1,5 @@
 ## Hello there 👀
-I'm Alina, a Junior Data Engineer / Analyst from Ukraine. 
+I'm Alina, a Junior Data Engineer/Analyst from Ukraine with a background in sociology. 
 I like to build automated systems to handle data so humans don't have to.
 
 ### Technical Toolkit
